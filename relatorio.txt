@@ -1,0 +1,14 @@
+
+RELATORIO DE VENDAS
+
+Gerado em: 27/08/2026 15:37
+Total faturado: R$ 1936.80
+Itens vendidos: 32
+Media por venda: R$ 193.68
+Produto que mais vendeu: Camiseta Estampada
+
+Vendas por categoria:
+  - Casa: R$ 449.00
+  - Vestuario: R$ 648.70
+  - Informatica: R$ 839.10
+
